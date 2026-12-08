@@ -1,0 +1,17 @@
+file '/home/ubuntu/hakku/film/frames/01-opening.png'
+duration 20
+file '/home/ubuntu/hakku/film/frames/02-check.png'
+duration 20
+file '/home/ubuntu/hakku/film/frames/03-results.png'
+duration 22
+file '/home/ubuntu/hakku/film/frames/04-documents.png'
+duration 20
+file '/home/ubuntu/hakku/film/frames/05-practice.png'
+duration 20
+file '/home/ubuntu/hakku/film/frames/06-ngo.png'
+duration 20
+file '/home/ubuntu/hakku/film/frames/07-partner.png'
+duration 22
+file '/home/ubuntu/hakku/film/frames/08-outro.png'
+duration 18
+file '/home/ubuntu/hakku/film/frames/08-outro.png'

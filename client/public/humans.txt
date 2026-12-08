@@ -1,0 +1,9 @@
+/* TEAM */
+Design & Development: mydesignnexus
+Site: https://www.mydesignnexus.in/
+WhatsApp Contact: +91 8861 241984
+
+/* SITE */
+Product: Hakku (ಹಕ್ಕು / हक़)
+Standards: HTML5, CSS3, TypeScript, WCAG 2.2 AA
+Languages: English, Kannada (ಕನ್ನಡ), Hindi (हिन्दी)

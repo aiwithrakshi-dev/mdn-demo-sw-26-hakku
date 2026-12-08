@@ -1,0 +1,155 @@
+/*!
+ * Hakku · Design & developed by mydesignnexus — https://www.mydesignnexus.in/
+ * mydesignnexus
+ */
+
+:root {
+  /* Colour tokens — Light theme (default: "The helpful neighbour") */
+  --bg: #FBF8F3;
+  --surface: #FFFFFF;
+  --surface-2: #F2EDE4;
+  --line: #E1D9CC;
+  --ink: #1A1719;
+  --ink-2: #5E585C;
+  --primary: #8E2C48;
+  --primary-hover: #76223A;
+  --on-primary: #FFFFFF;
+  --likely: #1E7A4C;
+  --likely-bg: #EAF6EF;
+  --ask: #A16207;
+  --ask-bg: #FEF7E0;
+  --no: #6B6468;
+  --no-bg: #F1EFEF;
+  --danger: #B42318;
+  --danger-bg: #FDECEB;
+  --info: #2F5E9E;
+  --info-bg: #EAF1FA;
+
+  /* Semantic component aliases */
+  --paper: var(--bg);
+  --paper-2: var(--surface-2);
+  --border: var(--line);
+  --border-strong: color-mix(in srgb, var(--line) 75%, var(--ink) 25%);
+  --ink-3: color-mix(in srgb, var(--ink-2) 78%, var(--bg) 22%);
+  --primary-ink: var(--on-primary);
+  --primary-soft: color-mix(in srgb, var(--primary) 11%, var(--bg) 89%);
+  --likely-soft: var(--likely-bg);
+  --ask-soft: var(--ask-bg);
+  --no-soft: var(--no-bg);
+
+  /* Typography */
+  --font-sans: 'Hind', 'Hind Mysuru', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Roboto Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Type scale */
+  --text-display: clamp(40px, 5vw, 60px);
+  --leading-display: 1.1;
+  --text-h1: 28px;
+  --leading-h1: 36px;
+  --text-h2: 22px;
+  --leading-h2: 30px;
+  --text-h3: 18px;
+  --leading-h3: 26px;
+  --text-body: 17px;
+  --leading-body: 28px;
+  --text-question: 24px;
+  --leading-question: 34px;
+  --text-body-sm: 14px;
+  --leading-body-sm: 22px;
+  --text-label: 13px;
+  --leading-label: 18px;
+  --text-figure-xl: 40px;
+  --leading-figure-xl: 44px;
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-14: 56px;
+  --space-20: 80px;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  /* Shadows (beautiful-shadows neutral layered depth) */
+  --shadow-1: 0px 2px 3px -1px rgba(26, 23, 25, 0.08),
+              0px 1px 0px 0px rgba(26, 23, 25, 0.03),
+              0px 0px 0px 1px rgba(26, 23, 25, 0.06);
+  --shadow-2: 0px 0px 0px 1px rgba(26, 23, 25, 0.06),
+              0px 2px 4px -1px rgba(26, 23, 25, 0.06),
+              0px 8px 12px -4px rgba(26, 23, 25, 0.08),
+              0px 20px 28px -10px rgba(26, 23, 25, 0.10);
+
+  /* Shadcn/Tailwind bridge */
+  --background: var(--bg);
+  --foreground: var(--ink);
+  --card: var(--surface);
+  --card-foreground: var(--ink);
+  --popover: var(--surface);
+  --popover-foreground: var(--ink);
+  --primary-foreground: var(--on-primary);
+  --secondary: var(--surface-2);
+  --secondary-foreground: var(--ink);
+  --muted: var(--surface-2);
+  --muted-foreground: var(--ink-2);
+  --accent: var(--surface-2);
+  --accent-foreground: var(--ink);
+  --destructive: var(--danger);
+  --destructive-foreground: #FFFFFF;
+  --border: var(--line);
+  --input: var(--line);
+  --ring: var(--primary);
+  --radius: 12px;
+  --sidebar: var(--surface);
+  --sidebar-foreground: var(--ink);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--on-primary);
+  --sidebar-accent: var(--surface-2);
+  --sidebar-accent-foreground: var(--ink);
+  --sidebar-border: var(--line);
+  --sidebar-ring: var(--primary);
+}
+
+.dark {
+  --bg: #121012;
+  --surface: #1B181B;
+  --surface-2: #242024;
+  --line: #352F35;
+  --ink: #EFEAE6;
+  --ink-2: #ABA4A6;
+  --primary: #F08AA6;
+  --primary-hover: #F5A3B9;
+  --on-primary: #2E0A16;
+  --likely: #4FD18F;
+  --likely-bg: #12291E;
+  --ask: #FACC15;
+  --ask-bg: #2B240C;
+  --no: #9E979B;
+  --no-bg: #262225;
+  --danger: #F47067;
+  --danger-bg: #2E1514;
+  --info: #86AEEA;
+  --info-bg: #142235;
+
+  --shadow-1: 0px 2px 4px -1px rgba(0, 0, 0, 0.35),
+              0px 0px 0px 1px rgba(255, 255, 255, 0.06);
+  --shadow-2: 0px 0px 0px 1px rgba(255, 255, 255, 0.08),
+              0px 8px 16px -4px rgba(0, 0, 0, 0.45),
+              0px 24px 36px -12px rgba(0, 0, 0, 0.55);
+
+  --destructive-foreground: #2E0A16;
+}
+
+/* Kannada and Hindi readable body sizing */
+:lang(kn),
+:lang(hi) {
+  --text-body: 18px;
+  --leading-body: 30px;
+}
